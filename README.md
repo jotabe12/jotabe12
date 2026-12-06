@@ -11,7 +11,7 @@ Convierto datos en productos: modelos de machine learning, visión por computado
 | [SIDPOL — Random Forest distribuido](https://jotabe12.github.io/proyectos/sidpol/) | Pipeline concurrente en Go + RF distribuido en 3 nodos sobre 1,987,556 denuncias ([código](https://github.com/jotabe12/CC65-TB2-Grupo3-RandomForest-Denuncias)) | speedup **25.18×** |
 | [ALDIMI Predict](https://jotabe12.github.io/proyectos/aldimi/) | ML para un albergue de niños con cáncer: stock crítico, demanda y prioridad | recall **97 %** |
 | [EcoVision Perú](https://jotabe12.github.io/proyectos/ecovision/) | Clasificador de 5 tipos de plástico con transfer learning (MobileNetV2) | F1 **0.94** |
-| [ViviEstu](https://jotabe12.github.io/proyectos/viviestu/) | Plataforma web de vivienda para estudiantes, en producción | [demo en vivo](https://ihc-live-web.vercel.app) |
+| [ViviEstu](https://jotabe12.github.io/proyectos/viviestu/) | Web responsive para buscar vivienda, comparar zonas y reservar visitas | [demo en vivo](https://ihc-live-web.vercel.app) |
 
 **Stack:** Python · SQL · Go · Java · TypeScript — scikit-learn · XGBoost · TensorFlow/Keras · PyTorch · OpenCV — Spring Boot · FastAPI · Next.js · React — PostgreSQL · MongoDB · Redis · Docker · GitHub Actions · Power BI
 
